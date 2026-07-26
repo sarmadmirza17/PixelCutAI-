@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelCut AI - Background Remover</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+    PixelCut AI
+</div>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Pricing</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+    <a href="#" class="login-btn">Login</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Remove Image Background Instantly</h1>
+
+<p>
+Upload your image and remove the background in seconds using AI.
+</p>
+
+<div class="upload-box">
+
+<input type="file" id="imageInput" accept="image/*">
+
+<label for="imageInput">
+Choose Image
+</label>
+
+</div>
+
+<button id="removeBtn">
+Remove Background
+</button>
+
+</section>
+
+<section class="preview">
+
+<div class="card">
+
+<h2>Original Image</h2>
+
+<img id="beforeImage" src="" alt="">
+
+</div>
+
+<div class="card">
+
+<h2>Result</h2>
+
+<img id="afterImage" src="" alt="">
+
+</div>
+
+</section>
+
+<div class="download">
+
+<button id="downloadBtn">
+Download PNG
+</button>
+
+</div>
+
+<footer>
+
+<p>
+© 2026 PixelCut AI • All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
